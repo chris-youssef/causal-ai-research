@@ -1,2 +1,6 @@
 .venv/
 .vscode/parkinsons_research/pd_dataset.csv
+
+.DS_Store
+parkinsons_research.zip
+parkinsons_research/*.csv
