@@ -253,3 +253,7 @@ significant_results.to_csv(
     Path.home() / "Downloads" / "significant_results.csv",
     index=False
 )
+
+print()
+print(df.columns.tolist())
+print(f"Total columns: {len(df.columns)}")
