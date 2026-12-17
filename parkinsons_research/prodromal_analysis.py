@@ -146,6 +146,8 @@ variables = [
 
 results = []
 
+progression_data = {}
+
 
 for variable in variables:
 
